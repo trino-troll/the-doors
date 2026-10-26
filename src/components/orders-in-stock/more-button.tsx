@@ -93,7 +93,7 @@ export function MoreButton({ order }: { order: OrderInStock }) {
                     alert(
                         `Загружено ${
                             result.files.length
-                        } файлов, но есть ошибки:\n${result.errors.join('\n')}`
+                        } файлов, но есть ошибки:\n${result.errors.join('\n')}`,
                     );
                 }
             } else {
@@ -198,13 +198,13 @@ export function MoreButton({ order }: { order: OrderInStock }) {
                                         >
                                             <div
                                                 className={clsx(
-                                                    'absolute top-[2px] h-6 w-7 rounded-full transition-all duration-300 transform',
+                                                    'absolute top-0.5 h-6 w-7 rounded-full transition-all duration-300 transform',
                                                     {
-                                                        'left-[2px] bg-red-600':
+                                                        'left-0.5 bg-red-600':
                                                             !editOrder.completed,
-                                                        'left-[calc(100%-2px)] translate-x-[-100%] bg-green-600':
+                                                        'left-[calc(100%-2px)] -translate-x-full bg-green-600':
                                                             editOrder.completed,
-                                                    }
+                                                    },
                                                 )}
                                             ></div>
                                         </div>
