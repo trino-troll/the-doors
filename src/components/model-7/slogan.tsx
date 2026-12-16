@@ -33,6 +33,25 @@ export function Slogan() {
                     подшипнике — всё для комфорта каждый день.
                 </p>
             </div>
+            <div className="p-5 bg-white border border-gray-200 rounded-xl shadow-sm">
+                <p className="font-bold text-gray-900">За 13850 вы получите:</p>
+                <p className="text-sm text-gray-500 mt-1">
+                    Дверной короб, утепленое полотно, комплет фурнитуры и
+                    ключей!
+                </p>
+            </div>
+            <div className="p-5 bg-white border border-gray-200 rounded-xl shadow-sm">
+                <p className="font-bold text-gray-900">Доставка</p>
+                <p className="text-sm text-gray-500 mt-1">
+                    самовывоз из Нижнего Новгорода
+                </p>
+                <p className="text-sm text-gray-500 mt-1">
+                    по Нижнему Новгороду
+                </p>
+                <p className="text-sm text-gray-500 mt-1">
+                    по Нижегородской области обсуждается отдельно
+                </p>
+            </div>
         </div>
     );
 }

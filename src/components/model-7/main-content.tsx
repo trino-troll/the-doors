@@ -28,11 +28,7 @@ export function MainContant() {
                     }).replace(/</g, '\\u003c'),
                 }}
             />
-            ;
             <section className="container mx-auto px-4 lg:py-12 max-w-7xl">
-                <h1 className="text-2xl md:text-4xl lg:text-5xl font-extrabold text-gray-900 mb-4 md:mb-6 leading-tight tracking-tight">
-                    Доступная и качественная дверь — 13 850 ₽
-                </h1>
                 <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start bg-gray-50 p-2 rounded-3xl">
                     {/* Блок презентации и фото */}
                     <CaruseleImage />
@@ -58,18 +54,15 @@ export function MainContant() {
                             </span>
                         </div>
 
+                        <div className="flex items-center gap-3 bg-emerald-50 border border-emerald-200 text-emerald-700 rounded-lg mt-4 px-4 py-3 font-medium text-sm">
+                            <span className="font-bold">1 год гарантия</span>
+                        </div>
+
                         {/* CTA */}
                         <CallToAction />
 
                         <div className="text-center text-xs md:textsm mt-10 p-6 bg-white border border-gray-200 rounded-xl shadow-sm">
-                            <p>
-                                Не является публичной офертой. Цена и наличие
-                                указаны для ознакомления.
-                            </p>
-                            <p>
-                                Актуальную стоимость уточняйте у менеджера при
-                                оформлении заявки.
-                            </p>
+                            <p>Не является публичной офертой.</p>
                         </div>
                     </div>
                 </div>

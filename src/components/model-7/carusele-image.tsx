@@ -5,7 +5,15 @@ import { useState } from 'react';
 
 export function CaruseleImage() {
     const [num, setNum] = useState(1);
-    const nums = [1, 2, 3, 4, 5, 6, 7];
+    const photos = [
+        { number: 1, desc: 'Главное фото' },
+        { number: 2, desc: 'Описание характеристик' },
+        { number: 3, desc: 'Петли' },
+        { number: 4, desc: 'Замки и ручка' },
+        { number: 5, desc: 'Угол дверного короба' },
+        { number: 6, desc: 'Внутреннее устройство дверного короба' },
+        { number: 7, desc: 'Внешняя отделка ффурнитуры' },
+    ];
 
     return (
         <div className="w-full">
@@ -14,7 +22,7 @@ export function CaruseleImage() {
                 <div className="absolute inset-0">
                     <Image
                         src={`/model-7/${num}.webp`}
-                        alt="Дверь Модель 7"
+                        alt={`Дверь Модель 7 | ${photos[num - 1].desc}`}
                         fill
                         className="object-cover"
                         sizes="(max-width: 768px) 100vw, (max-width: 1280px) 50vw, 600px"
@@ -30,13 +38,13 @@ export function CaruseleImage() {
 
             {/* Миниатюры: горизонтальный скролл на мобильных, сетка на больших экранах */}
             <div className="overflow-x-auto flex gap-3 p-2 pt-1">
-                {nums.map((number) => {
-                    const isActive = number === num;
+                {photos.map((number) => {
+                    const isActive = number.number === num;
                     return (
                         <button
-                            key={number}
+                            key={number.number}
                             type="button"
-                            onClick={() => setNum(number)}
+                            onClick={() => setNum(number.number)}
                             className={`block rounded-lg overflow-hidden border-2 transition-all duration-200
                 ${
                     isActive
@@ -46,8 +54,8 @@ export function CaruseleImage() {
                         >
                             <div className="aspect-4/3 w-20 sm:w-[100px] md:w-[120px] relative">
                                 <Image
-                                    src={`/model-7/${number}.webp`}
-                                    alt={`Дверь Модель 7, фото ${number}`}
+                                    src={`/model-7/${number.number}.webp`}
+                                    alt={`Дверь Модель 7 | ${number.desc}`}
                                     fill
                                     className="object-cover"
                                     sizes="(max-width: 768px) 80px, (max-width: 1280px) 100px, 120px"
